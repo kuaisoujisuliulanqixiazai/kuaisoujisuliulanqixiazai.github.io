@@ -1,0 +1,108 @@
+﻿<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>快搜极速浏览器 - 搜得快 找得准 | 快搜极速浏览器官方下载</title>
+<meta name="description" content="快搜极速浏览器，搭载AI智能搜索引擎，聚合多源搜索结果，一搜即达。下载快搜极速浏览器，开启高效搜索新体验。">
+<meta name="keywords" content="快搜极速浏览器,快搜浏览器,搜索浏览器,AI搜索,智能搜索浏览器,快搜下载">
+<style>
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Microsoft YaHei', sans-serif; background: linear-gradient(180deg, #eff6ff 0%, #f8fafc 100%); color: #0f172a; line-height: 1.7; }
+.container { max-width: 1100px; margin: 0 auto; padding: 0 24px; }
+header { padding: 16px 0; background: rgba(255,255,255,0.8); backdrop-filter: blur(10px); position: sticky; top: 0; z-index: 100; border-bottom: 1px solid #e2e8f0; }
+.logo { font-size: 20px; font-weight: 800; color: #0f172a; display: flex; align-items: center; gap: 8px; }
+.logo .mark { width: 34px; height: 34px; background: linear-gradient(135deg, #2563eb, #7c3aed); border-radius: 50%; display: flex; align-items: center; justify-content: center; color: #fff; }
+.hero { padding: 70px 0 50px; text-align: center; }
+.hero h1 { font-size: clamp(30px, 5vw, 48px); font-weight: 900; margin-bottom: 14px; }
+.hero h1 span { background: linear-gradient(135deg, #2563eb, #7c3aed); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+.hero p { color: #64748b; font-size: 17px; max-width: 560px; margin: 0 auto 32px; }
+.search-box { max-width: 640px; margin: 0 auto 40px; display: flex; background: #fff; border-radius: 50px; box-shadow: 0 4px 24px rgba(0,0,0,0.08); overflow: hidden; }
+.search-box input { flex: 1; border: none; padding: 16px 24px; font-size: 16px; outline: none; }
+.search-box button { background: linear-gradient(135deg, #2563eb, #7c3aed); color: #fff; border: none; padding: 16px 28px; font-size: 16px; font-weight: 600; cursor: pointer; }
+.engines { display: flex; justify-content: center; gap: 12px; flex-wrap: wrap; margin-bottom: 40px; }
+.engine-tag { padding: 6px 16px; border-radius: 20px; font-size: 13px; font-weight: 500; background: #fff; border: 1px solid #e2e8f0; color: #475569; }
+.engine-tag.active { background: #2563eb; color: #fff; border-color: #2563eb; }
+.advantage { padding: 60px 0; }
+.advantage h2 { text-align: center; font-size: 26px; margin-bottom: 40px; }
+.adv-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
+.adv-card { background: #fff; border-radius: 16px; padding: 32px 24px; box-shadow: 0 2px 8px rgba(0,0,0,0.04); text-align: center; transition: all 0.3s; }
+.adv-card:hover { transform: translateY(-4px); box-shadow: 0 12px 32px rgba(0,0,0,0.08); }
+.adv-card .icon-circle { width: 60px; height: 60px; border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 0 auto 16px; font-size: 28px; }
+.adv-card:nth-child(1) .icon-circle { background: #dbeafe; }
+.adv-card:nth-child(2) .icon-circle { background: #ede9fe; }
+.adv-card:nth-child(3) .icon-circle { background: #dcfce7; }
+.adv-card h3 { font-size: 17px; margin-bottom: 8px; }
+.adv-card p { color: #64748b; font-size: 14px; }
+.dl-section { padding: 60px 0; text-align: center; }
+.dl-section h2 { font-size: 28px; margin-bottom: 8px; }
+.dl-section .sub { color: #64748b; margin-bottom: 32px; }
+.dl-btns { display: flex; gap: 16px; justify-content: center; flex-wrap: wrap; }
+.dl-btn { padding: 14px 30px; border-radius: 50px; font-size: 16px; font-weight: 700; text-decoration: none; transition: all 0.3s; }
+.dl-btn.primary { background: linear-gradient(135deg, #2563eb, #7c3aed); color: #fff; }
+.dl-btn.primary:hover { transform: translateY(-3px); box-shadow: 0 10px 30px rgba(37,99,235,0.3); }
+.dl-btn.secondary { background: #fff; border: 2px solid #e2e8f0; color: #0f172a; }
+.dl-btn.secondary:hover { border-color: #2563eb; }
+footer { background: #0f172a; padding: 40px 0; text-align: center; }
+footer p { color: #64748b; font-size: 13px; }
+.pc-only { display: inline-flex; }
+.mobile-only { display: none; }
+@media (max-width: 768px) {
+  .adv-grid { grid-template-columns: 1fr; }
+  .pc-only { display: none; }
+  .mobile-only { display: inline-flex; }
+}
+</style>
+</head>
+<body>
+<header>
+  <div class="container">
+    <div class="logo"><div class="mark">&#128269;</div>快搜极速浏览器</div>
+  </div>
+</header>
+<section class="hero">
+  <div class="container">
+    <h1>快搜<span>极速</span>浏览器</h1>
+    <p>AI智能搜索引擎，聚合百度、谷歌、必应等多源结果。搜得更快，找得更准，一搜即达。</p>
+    <div class="search-box">
+      <input type="text" placeholder="输入关键词，智能搜索...">
+      <button>&#128269; 搜索</button>
+    </div>
+    <div class="engines">
+      <span class="engine-tag active">AI聚合搜索</span>
+      <span class="engine-tag">百度</span>
+      <span class="engine-tag">Google</span>
+      <span class="engine-tag">Bing</span>
+      <span class="engine-tag">搜狗</span>
+      <span class="engine-tag">360搜索</span>
+    </div>
+  </div>
+</section>
+<section class="advantage">
+  <div class="container">
+    <h2>快搜三绝</h2>
+    <div class="adv-grid">
+      <div class="adv-card"><div class="icon-circle">&#127919;</div><h3>搜得准</h3><p>AI语义理解你的搜索意图，即使输入模糊也能精准命中目标信息。</p></div>
+      <div class="adv-card"><div class="icon-circle">&#9889;</div><h3>搜得快</h3><p>多引擎并行搜索，毫秒级返回结果，比传统搜索快3倍。</p></div>
+      <div class="adv-card"><div class="icon-circle">&#128230;</div><h3>搜得全</h3><p>聚合全网信息源，网页、图片、视频、学术、新闻一网打尽。</p></div>
+    </div>
+  </div>
+</section>
+<section class="dl-section">
+  <div class="container">
+    <h2>立即下载 快搜极速浏览器</h2>
+    <p class="sub">体验AI驱动的智能搜索</p>
+    <div class="dl-btns">
+      <a href="https://www.xiazai.889988.info/" rel="nofollow" class="dl-btn primary pc-only">&#128421; Windows 免费下载</a>
+      <a href="https://www.xiazai.889988.info/" rel="nofollow" class="dl-btn primary mobile-only">&#128241; Android 下载</a>
+      <a href="https://www.xiazai.889988.info/" rel="nofollow" class="dl-btn secondary">macOS 下载</a>
+    </div>
+  </div>
+</section>
+<footer>
+  <div class="container"><p>&copy; 2026 快搜极速浏览器 版权所有 | 快搜 · 精准 · 高效</p></div>
+</footer>
+<script charset="UTF-8" id="LA_COLLECT" src="//sdk.51.la/js-sdk-pro.min.js"></script>
+<script>LA.init({id:"Ju40pEfBnabx2cSK",ck:"Ju40pEfBnabx2cSK"})</script>
+</body>
+</html>
